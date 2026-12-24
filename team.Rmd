@@ -62,7 +62,15 @@ knitr::include_graphics("image/img_mp.jpg")
 knitr::include_graphics("image/img_at.jpg")
 ```
 
-**Dr. [Akira Terui](https://scholar.google.com/citations?user=H9OuCKsAAAAJ&hl=ja&authuser=1)**, PI -- I'm interested in spatial ecology in general. My research career started at the University of Tokyo where I studied metapopulation structure of the endangered freshwater mussel *Margaritifera laevis*. After obtaining Ph.D., my research interests expanded. Thus far, I studied freshwater mussels, fish, aquatic and terrestrial insects, plants, and seabirds in collaboration with excellent researchers across the globe. While my research spans across multiple taxa, all tied with a common thread - space. More recently, I started using mathematical approaches and try to integrate theoretical and field research. I'm a lover of streams, tennis, and programming in R. Small gardening became one of my hobbies during quarantine.
+**[Akira Terui](https://scholar.google.com/citations?user=H9OuCKsAAAAJ&hl=ja&authuser=1)**, PI -- I'm interested in spatial ecology in general. My research career started at the University of Tokyo where I studied metapopulation structure of the endangered freshwater mussel *Margaritifera laevis*. After obtaining Ph.D., my research interests expanded. Thus far, I studied freshwater mussels, fish, aquatic and terrestrial insects, plants, and seabirds in collaboration with excellent researchers across the globe. While my research spans across multiple taxa, all tied with a common thread - space. More recently, I started using mathematical approaches and try to integrate theoretical and field research. I'm a lover of streams, tennis, and programming in R. Small gardening became one of my hobbies during quarantine.
+:::
+
+::: float-image
+```{r out.width='200px', out.extra='style="float:left; padding:10px"', echo=FALSE}
+knitr::include_graphics("image/img_mz.png")
+```
+
+**Mitch Zheng**, Master student -- I'm from Sacramento, California and grew up across from the Sacramento River. I always enjoyed exploring the river and combined with my interest in fish, I decided to pursue a career in freshwater ecology. More specifically, I'm interested in studying ecosystem resilience and how we can improve the relationship between human land-use and ecological functionality. I received my bachelor’s degree at UC Berkeley, and worked for the USGS after graduating. Most recently, I worked on O‘ahu at James Campbell National Wildlife Refuge for the USFWS. Although I enjoy working in the field, I hope to develop modeling and statistical analysis techniques while under Professor Terui. Outside of school, I like volleyball, gardening, and exploring new areas.
 :::
 
 ### Alumni
